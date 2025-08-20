@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M4ABP5</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+<body>
+    <main>
+        <div class="container py-4">
+            <header class="pb-3 mb-4 border-bottom">
+                <a href="/" class="d-flex align-items-center text-body-emphasis text-decoration-none">
+                    <span class="fs-4">M4ABP5</span>
+                </a>
+            </header>
+
+            <!-- Nueva sección para las funciones -->
+            <div class="row align-items-md-stretch">
+
+                <!-- Sumatoria -->
+                <div class="col-md-6 mb-4">
+                    <div class="h-100 p-5 text-bg-dark rounded-3">
+                        <h2 class="text-center">Calcular Sumatoria</h2>
+                        <p>Ingrese un número entero menor que 100 para calcular la sumatoria de 1 hasta n.</p>
+                        <input type="number" class="form-control" id="numeroSumatoria" placeholder="Ingrese un número"
+                            required>
+                        <button class="btn btn-primary mt-3" onclick="mostrarSumatoria()">Calcular</button>
+                        <div id="resultadoSumatoria" class="mt-3"></div>
+                    </div>
+                </div>
+
+                <!-- Número Primo -->
+                <div class="col-md-6 mb-4">
+                    <div class="h-100 p-5 text-bg-dark rounded-3">
+                        <h2 class="text-center">¿Es Primo?</h2>
+                        <p>Ingrese un número para verificar si es primo.</p>
+                        <input type="number" class="form-control" id="numeroPrimo" placeholder="Ingrese un número"
+                            required>
+                        <button class="btn btn-primary mt-3" onclick="mostrarEsPrimo()">Verificar</button>
+                        <div id="resultadoPrimo" class="mt-3"></div>
+                    </div>
+                </div>
+
+                <!-- Cuenta Regresiva -->
+                <div class="col-md-6 mb-4">
+                    <div class="h-100 p-5 text-bg-dark rounded-3">
+                        <h2 class="text-center">Cuenta Regresiva</h2>
+                        <p>Ingrese un número entero menor que 100 para generar una cuenta regresiva.</p>
+                        <input type="number" class="form-control" id="numeroRegresiva" placeholder="Ingrese un número"
+                            required>
+                        <button class="btn btn-primary mt-3" onclick="mostrarCuentaRegresiva()">Generar</button>
+                        <div id="resultadoRegresiva" class="mt-3"></div>
+                    </div>
+                </div>
+
+                <!-- Sumatoria de Pares -->
+                <div class="col-md-6 mb-4">
+                    <div class="h-100 p-5 text-bg-dark rounded-3">
+                        <h2 class="text-center">Sumatoria de Pares</h2>
+                        <p>Ingrese un número mayor que 10 y menor que 1000 para calcular la sumatoria de pares.</p>
+                        <input type="number" class="form-control" id="numeroSumatoriaPares"
+                            placeholder="Ingrese un número" required>
+                        <button class="btn btn-primary mt-3" onclick="mostrarSumatoriaPares()">Calcular</button>
+                        <div id="resultadoSumatoriaPares" class="mt-3"></div>
+                    </div>
+                </div>
+
+                <!-- Tabla de Multiplicar -->
+                <div class="col-md-6 mb-4">
+                    <div class="h-100 p-5 text-bg-dark rounded-3">
+                        <h2 class="text-center">Tabla de Multiplicar</h2>
+                        <p>Ingrese un número para generar su tabla de multiplicar hasta el 12.</p>
+                        <input type="number" class="form-control" id="numeroTabla" placeholder="Ingrese un número"
+                            required>
+                        <button class="btn btn-primary mt-3" onclick="mostrarTablaMultiplicar()">Generar</button>
+                        <div id="resultadoTabla" class="mt-3"></div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="pt-3 mt-4 text-body-secondary border-top">
+                © 2025 Francisco Hidalgo
+            </footer>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="./assets/js/funciones.js"></script>
+    <script src="./assets/js/funcionesUI.js"></script>
+</body>
+
+</html>
